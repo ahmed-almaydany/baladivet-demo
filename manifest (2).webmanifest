@@ -1,0 +1,30 @@
+{
+ "name": "بلديفيت — مساعد صوتي لمربي المواشي (ديمو)",
+ "short_name": "بلديفيت",
+ "description": "ديمو تجريبي: مساعد صوتي بالعامية المصرية لمربي المواشي الصغير. مش أداة تشخيص.",
+ "lang": "ar-EG",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F4F1EA",
+ "theme_color": "#0F5B46",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
