@@ -1,5 +1,5 @@
 /* بلديفيت — service worker: تخزين هيكل الصفحة للعمل بدون نت */
-const CACHE = "baladivet-v3";
+const CACHE = "baladivet-v4";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "judge.html", "english.html"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
