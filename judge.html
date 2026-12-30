@@ -93,11 +93,12 @@
     <p>The first version matched one canned wording per card. It now matches how farmers actually phrase things: different verbs, dialect words, colloquial body-part names, word order and common misspellings. A red flag still routes to the vet, and no medical decision, red-flag rule or line of advice was changed.</p>
     <table>
       <tr><th>Internal matching test</th><th>Before</th><th>After</th></tr>
-      <tr><td>Correct card on first attempt</td><td class="num">62.0%</td><td class="num">97.9%</td></tr>
-      <tr><td>Correct decision</td><td class="num">69.3%</td><td class="num">99.5%</td></tr>
-      <tr><td>No answer given</td><td class="num">21.4%</td><td class="num">0.5%</td></tr>
+      <tr><td>Correct card on first attempt</td><td class="num">62.0%</td><td class="num">98.4%</td></tr>
+      <tr><td>Correct decision</td><td class="num">69.3%</td><td class="num">100%</td></tr>
+      <tr><td>No answer given</td><td class="num">21.4%</td><td class="num">0%</td></tr>
+      <tr><td>Red-flag sentences reaching the vet</td><td class="num">8 of 12</td><td class="num">16 of 16</td></tr>
     </table>
-    <p class="hint">192 sentences written by us for this test, run on the same build before and after the change. These are internal test sentences, not real users and not field data. The English path was measured separately at 96.9% on 96 sentences.</p>
+    <p class="hint">The matching numbers come from 192 sentences written by us for this test, run on the same build before and after the change. The red-flag row adds 12 red-flag sentences and 13 out-of-scope sentences, 221 cases in total. These are internal test sentences, not real users and not field data. The English path was measured separately at 96.9% on 96 sentences.</p>
   </div>
 
   <div class="flag">
